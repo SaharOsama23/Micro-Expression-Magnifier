@@ -1,9 +1,3 @@
-"""
-Project: Micro-Expression Detection via Motion Magnification
-Technique: Eulerian Video Magnification
-Language: Python with OpenCV, NumPy, SciPy
-"""
-
 import cv2
 import numpy as np
 import scipy.signal as signal
